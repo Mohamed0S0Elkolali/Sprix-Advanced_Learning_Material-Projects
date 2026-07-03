@@ -1,0 +1,137 @@
+/*
+changed the defualt styling in the page for the background and
+font and prevented the user from selecting anything in the page
+*/
+body {
+	cursor: default;
+	user-select: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+/* remove underline from links and set color to black */
+a {
+	text-decoration: none;
+	color: black;
+}
+/* change link color on hover */
+a:hover {
+	color: #0013bd;
+}
+/* set header text color to white */
+header {
+	color: white;
+}
+/* add border radius to all images */
+img {
+	border-radius: 30px;
+}
+/* fixed navigation bar styling */
+#nav {
+	position: fixed;
+	top: 0px;
+	left: 0;
+	right: 0;
+	width: 100%;
+	background-color: rgb(211, 210, 210);
+	padding: 3px 0px;
+	display: flex;
+	align-items: center;
+	flex-direction: row;
+	justify-content: space-around;
+	z-index: 1000;
+}
+#content {
+	margin-top: 5%;
+}
+#mainCard {
+	margin-top: 75px;
+	margin-bottom: 0px;
+	position: relative;
+}
+/* style main card headings and paragraph with white color and absolute positioning */
+#mainCard h1,
+#mainCard h2,
+#mainCard p {
+	color: white;
+	position: absolute;
+	left: 20px;
+}
+#mainCard h1 {
+	top: 10px;
+}
+#mainCard h2 {
+	top: 60px;
+}
+/* positioned and styled main card paragraph */
+#mainCard > p {
+	top: 100px;
+	font-weight: bolder;
+	width: 50%;
+}
+/* style main card image with border and full width */
+#mainCard img {
+	border: solid;
+	width: 100%;
+	max-height: 500px;
+}
+/* made the layout for interests section flex */
+#interests {
+	display: flex;
+	gap: 10px;
+	margin-top: 30px;
+	margin-bottom: 100px;
+}
+/* set width for sections after interests */
+#interests ~ section {
+	width: 200px;
+}
+.card {
+	position: relative;
+}
+/* style card images with width, height, and border */
+.card img {
+	width: 100%;
+	height: 350px;
+	border: solid;
+}
+/* style card headings and paragraphs with absolute positioning and white color */
+.card h3,
+.card p {
+	position: absolute;
+	left: 20px;
+	color: white;
+}
+/* position card h3 heading */
+.card h3 {
+	top: 10px;
+}
+/* position and style card paragraph */
+.card p {
+	top: 60px;
+	font-weight: bolder;
+	width: 70%;
+}
+/* set text color to black for all these elements*/
+#colorBlack p,
+#colorBlack h3,
+#pBlack {
+	color: black;
+}
+/* create flex layout for contact info section */
+#contactInfo {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+	margin-bottom: 100px;
+}
+/* set width for sections inside contact info */
+#contactInfo section {
+	width: 50%;
+}
+/* set image height to fill container */
+#contactInfo > section > img {
+	height: 100%;
+}
+#contact {
+	text-align: center;
+	margin-bottom: 40px;
+}

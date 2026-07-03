@@ -1,0 +1,203 @@
+/*
+changed the defualt styling in the page for the background and
+font and prevented the user from selecting anything in the page
+*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  background-color: #bbc6ff;
+  cursor: default;
+  user-select: none;
+}
+/*
+changed the font family for the title and centered it
+*/
+#title {
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+  color: #01137a;
+  margin-top: 20px;
+}
+/*
+made the reminder bold and centered
+*/
+#reminder {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/*
+changed the border style and made the input field centered
+*/
+#taskTitleInput {
+  display: block;
+  text-align: center;
+  font-size: 15px;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 11px;
+  padding: 10px;
+  width: 70%;
+  accent-color: white;
+  border: #00b7ff solid 1px;
+}
+/*
+added transition effect and shadow for task input field when focused
+*/
+#taskTitleInput:focus {
+  transition-duration: 0.3s;
+  outline: #002fff solid 2px;
+  outline-offset: 3px;
+  box-shadow: 0 0 20px #0328ff;
+  color: #000000;
+}
+#taskTitleInput:focus::placeholder {
+  visibility: hidden;
+}
+/*
+changed the background color and added padding
+*/
+.taskTitleBtn {
+  margin-top: 20px;
+  margin-bottom: 0px;
+  border: none;
+  padding: 10px 20px 10px 20px;
+  border-radius: 10px;
+  background-color: #9fa9e0;
+  color: #fff;
+}
+/*
+added hover effect with color change and shadow
+*/
+.taskTitleBtn:hover {
+  transition-duration: 0.6s;
+  background-color: #183bff;
+  box-shadow: 0 0 20px #673ff8;
+  outline: solid 2px;
+  outline-offset: 3px;
+  outline-color: #183bff;
+}
+/*
+changed the background color for the button when clicked
+*/
+.taskTitleBtn:active {
+  transition-duration: 0.3s;
+  background-color: #e802fd;
+}
+/*
+positioned the add task button
+*/
+#addTaskBtn {
+  margin-left: 45%;
+}
+/*
+changed the text color
+*/
+#taskCounter {
+  color: #070763;
+}
+/*
+created a flex container for displaying tasks in a row
+*/
+#taskContainer {
+  display: flex;
+  flex-direction: row;
+  border: solid #111164;
+  height: 300px;
+  border-radius: 20px;
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/*
+styled individual task cards with column layout and custom styling
+*/
+.task {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: solid rgb(0, 26, 255) 1px;
+  border-radius: 20px;
+  background-color: #a1b0f3;
+  width: 200px;
+  padding: 8px;
+  min-height: 180px;
+}
+/*
+centered the task title text
+*/
+.taskTitle {
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-align: center;
+}
+/*
+changed the border color  and font size and added padding
+*/
+.taskInput {
+  display: block;
+  text-align: center;
+  font-size: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 11px;
+  padding: 5px 10px 5px 10px;
+  width: 70%;
+  accent-color: white;
+  border: #00b7ff solid 1px;
+}
+/*
+added focus with transition and shadow
+*/
+.taskInput:focus {
+  transition-duration: 0.3s;
+  outline: #002fff solid 2px;
+  box-shadow: 0 0 20px #0328ff;
+  color: #000000;
+}
+/*
+made the placeholder invisible when the input is focused
+*/
+.taskInput:focus::placeholder {
+  visibility: hidden;
+}
+/*
+styled the task buttons with flex layout and changed background color
+*/
+.taskBtn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #747eb8;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 12px;
+}
+/*
+added hover effect with color change and blue shadow
+*/
+.taskBtn:hover {
+  transition-duration: 0.3s;
+  background-color: #162fbe;
+  transition-duration: 0.2s;
+  box-shadow: 0 0 10px #0000ff;
+}
+/*
+styled the task info text with word wrapping and custom border
+*/
+.taskInfoText {
+  user-select: all;
+  padding: 0;
+  word-wrap: break-word;
+  border: solid #01137a 2px;
+  border-radius: 10px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+  padding: 5px;
+  height: 100%;
+}

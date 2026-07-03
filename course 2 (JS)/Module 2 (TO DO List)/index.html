@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>TO DO LIST</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- the title -->
+    <h1 id="title">TO DO LIST</h1>
+    <!-- a reminder to user -->
+    <p id="reminder">You can add your tasks here</p>
+    <!-- the input field for thr tasks'title -->
+    <input
+      type="text"
+      id="taskTitleInput"
+      placeholder="Add your task's title here"
+    />
+    <!-- the button to add the task with the title the user had choosen -->
+    <button class="taskTitleBtn" id="addTaskBtn">Add</button>
+    <!-- the button to reset the tasks -->
+    <button class="taskTitleBtn" id="resetTaskBtn">Reset</button>
+    <!-- placeholder with the initial number of tasks -->
+    <p id="taskCounter">Tasks Added: 0</p>
+    <!-- the place which the tasks willbe displayed in -->
+    <div id="taskContainer"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+/* 
+changed the background color and made the cursor default
+to make sure the user knows that the background is not interactive
+*/
+body {
+  background-color: #ead7fa;
+  cursor: default;
+}
+/*
+changed the style of all future links
+*/
+a {
+  text-decoration: none;
+  font-weight: bolder;
+  font-size: 30px;
+  color: #000000;
+}
+/*
+made all the links turn blue if hovered
+*/
+a:hover {
+  color: #0000ff;
+}
+/* 
+made the title font family times new roman and centered it
+*/
+#title {
+  font-family: "Times New Roman", Times, serif, times, sans-serif;
+  font-size: 40px;
+  color: #000000;
+  text-align: center;
+  margin-top: 20px;
+}
+/*
+made  the reminder font family arial
+to make more contrast with the title
+*/
+#reminder {
+  font-family: arial, sans-serif;
+  font-weight: bold;
+  font-size: 30px;
+  color: #000000;
+  text-align: center;
+  display: block;
+  margin-top: 150px;
+}
+/* 
+centered the input tag and changed its dimentions
+to make it better looking on a PC screen 
+*/
+#birth-year-input {
+  display: block;
+  text-align: center;
+  font-size: 15px;
+  margin-top: 80px;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 11px;
+  padding: 10px;
+  width: 70%;
+  accent-color: white;
+}
+/* 
+changed the color of the input tag if hovered
+*/
+#birth-year-input:hover {
+  transition-duration: 0.6s;
+  background-color: #5b5b97;
+  color: white;
+}
+/* 
+change the color of the input
+tag and adde shadow to it if focused
+*/
+#birth-year-input:focus {
+  outline: #4c0369 solid 2px;
+  box-shadow: 0 0 20px #000000;
+  color: #000000;
+}
+/*
+made sure the background color of the input tag is white
+if the input tag is both hovered and focused to
+make it more clear for the user
+*/
+#birth-year-input:hover:focus {
+  background-color: #fff;
+}
+/* 
+changed the placeholder color
+*/
+#birth-year-input::placeholder {
+  color: #000000;
+}
+/* 
+placeholder white if hovered
+*/
+#birth-year-input:hover::placeholder {
+  color: white;
+}
+/* 
+change the color of the button
+and its dimensions and centered it
+*/
+#calculate-button {
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 20px;
+  padding: 20px 20px;
+  background-color: #868cc5;
+  color: white;
+  cursor: pointer;
+}
+/* 
+added shadow and changed the color of the button if hovered
+*/
+#calculate-button:hover {
+  transition-duration: 0.6s;
+  background-color: #38027e;
+  box-shadow: 0 0 20px #560161;
+}
+/* 
+change the color of the button for a short
+time to black if clicked
+*/
+#calculate-button:active {
+  transition-duration: 0.2s;
+  background-color: #0c0c0c;
+}
+/*
+made the result centered
+*/
+#result {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 30px;
+  font-size: 25px;
+  color: #000000;
+}
+/*
+made the age link display diffirent color if hovered
+*/
+#age-link:hover {
+  color: #560161;
+}

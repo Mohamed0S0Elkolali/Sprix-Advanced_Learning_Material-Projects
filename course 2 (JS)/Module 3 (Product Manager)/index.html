@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title></title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link href="style.css" rel="stylesheet" />
+		<title>Product Manager</title>
+	</head>
+	<body>
+		<div id="container">
+			<div id="productManager">
+				<h1 id="title">Product Manager</h1>
+				<section id="inputs">
+					<input
+						type="text"
+						name="name"
+						id="productName"
+						placeholder="Product Name" />
+					<input
+						type="number"
+						name="price"
+						id="productPrice"
+						placeholder="Product Price" />
+					<input
+						type="number"
+						name="quantity"
+						id="productQuantity"
+						placeholder="Product Quantity" />
+				</section>
+				<section id="controles">
+					<p id="tip"></p>
+					<button id="addPrdctBtn">Add</button>
+					<button id="resetPrdctsBtn">Reset Products</button>
+				</section>
+			</div>
+			<div id="products">
+				<div id="productList"></div>
+			</div>
+		</div>
+		<script type="module" src="script.js"></script>
+	</body>
+</html>

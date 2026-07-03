@@ -1,0 +1,117 @@
+/* made the font of the page Times New Roman and changed the background color to white.*/
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #fff;
+}
+/* adjusted the h1 looks and centered it */
+h1 {
+  text-align: center;
+  color: #000000;
+  font-weight: bold;
+}
+/* adjusted the h2 looks and added margin to it */
+h2 {
+  color: #000000;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+/* changed the link looks */
+a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* made the link hoverable and added transition effect to it */
+a:hover {
+  color: #7b96e6;
+  transition-duration: 0.3s;
+  transition-delay: 0.1s;
+}
+/* made a border and adjusted the position of each section */
+.section {
+  border: 2px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
+/* adjusted line height and font size */
+p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #333333;
+  padding-left: 20px;
+  margin: auto auto 20px auto;
+}
+/* made the label font bold */
+label {
+  display: block;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+/* adjusted the input field looks and added hover and focus effects to it */
+input {
+  display: block;
+  width: 90%;
+  margin-bottom: 5px;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  outline: #55679e;
+}
+input:hover {
+  border: 2px solid #7b96e6;
+  background-color: #7b96e698;
+  transition-duration: 0.5s;
+}
+input:focus {
+  background-color: #7b96e6;
+  border: none;
+  outline: 2px solid #7b96e6;
+  border-radius: 10px;
+  cursor: pointer;
+  transition-duration: 0.5s;
+  outline-offset: 2px;
+  margin-bottom: 6px;
+}
+/* adjusted the button looks and added hover effect to it */
+button {
+  display: block;
+  margin: 10px auto 10px auto;
+  background-color: #8a70fd;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  align-items: center;
+}
+button:hover {
+  background-color: #5a3ebd;
+  border-radius: 30px;
+  transition-duration: 0.5s;
+  outline: 2px solid #5a3ebd;
+  outline-offset: 2px;
+}
+/* made the contact div take half the page */
+#contact {
+  width: 49%;
+  display: inline-block;
+  box-sizing: border-box;
+  margin-right: 1%;
+}
+/* made the skills div take half the page */
+#skills {
+  width: 49%;
+  vertical-align: top;
+  display: inline-block;
+  box-sizing: border-box;
+}
+/* made the copyright div take the whole page */
+#copyright {
+    width: 90%;
+    display: block;
+    text-align: center;
+}
